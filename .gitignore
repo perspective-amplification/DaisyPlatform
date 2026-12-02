@@ -1,50 +1,34 @@
-# Prerequisites
-*.d
+# Operating system
+Thumbs.db
+Desktop.ini
+.DS_Store
+$RECYCLE.BIN/
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
+# Editors and tools
+.vscode/
+.idea/
+*.swp
+*~
+*.tmp
 
-# Precompiled Headers
-*.gch
-*.pch
+# CAD working and backup files
+*.eprj2-journal
+*.eprj2-wal
+*.eprj2-shm
+*.bak
+*.dwl
+*.dwl2
+_autosave*
+*_backup/
+*.eprj_backup
 
-# Linker files
-*.ilk
+# Secrets and local settings
+.env
+.claude/settings.local.json
 
-# Debugger Files
-*.pdb
+# Third-party reference documents (kept locally, not redistributed)
+docs/reference/*.pdf
 
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# debug information files
-*.dwo
-
-# Project build output
-# build-<platform>/ since each build target gets its own directory
-Software/build/
-Software/build-*/
-
-# Claude Code local permission grants (at any depth)
-**/.claude/settings.json
-**/.claude/settings.local.json
+# Generated and debug output
+mechanical/Display.stl
+debug.log
