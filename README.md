@@ -32,6 +32,8 @@ From the firmware's point of view the board provides:
 | `mechanical/` | `Panel.dxf` (panel artwork), `Display.scad` (parametric display bezel and standoff), `Bezel1.stl` to `Bezel3.stl` (versions of the bezel, for printing) and `Standoff.stl` (the standoff) |
 | `docs/reference/` | Index of third-party documents (the documents themselves are not committed) |
 
+Print `Bezel3.stl`: it is currently the best of the three. The pots set the depth at which the board, and so the display, sits behind the top panel. This bezel extends below the level of the display, so it still reaches below the top panel at that depth.
+
 `Display.scad` uses the OpenSCAD [threadlib](https://github.com/adrianschlatter/threadlib) library, which is not included. `Display.stl` is generated from it and is not committed.
 
 ## Licence
