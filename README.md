@@ -6,7 +6,7 @@ Open hardware for a flexible Daisy Seed guitar effects platform: a controller bo
 
 | Project | Contents | Tested with this hardware |
 |---------|----------|---------------------------|
-| [DaisyFX](https://github.com/perspective-amplification/DaisyFX) | Multi-effects firmware (stereo pedal and amp builds) | *[Check: version]* |
+| [DaisyFX](https://github.com/perspective-amplification/DaisyFX) | Multi-effects firmware (stereo pedal and amp builds) | v1.5.0, on R1 and R2 boards |
 
 The firmware is a separate project with its own licence (GPL-3.0-or-later). Pin assignments are defined in `hardware_pins.h` in DaisyFX and must be kept consistent with this design.
 
