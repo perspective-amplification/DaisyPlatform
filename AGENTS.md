@@ -7,7 +7,7 @@ Conventions shared by the Perspective Amplification hardware repositories are in
 ## Layout
 
 - `hardware/Daisy.eprj2` - EasyEDA Pro project (schematic and PCB)
-- `mechanical/` - `Panel.dxf`, `Display.scad`, `Bezel.stl`
+- `mechanical/` - `Panel.dxf`, `Display.scad`, `Bezel1.stl` to `Bezel3.stl`, `Standoff.stl`
 - `docs/reference/` - index of third-party documents
 
 ## Rules

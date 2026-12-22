@@ -29,7 +29,7 @@ From the firmware's point of view the board provides:
 | Path | Contents |
 |------|----------|
 | `hardware/` | `Daisy.eprj2`, the EasyEDA Pro project (schematic sheets: Daisy, Input Output, Potentiometers, Switches; one PCB) |
-| `mechanical/` | `Panel.dxf` (panel artwork), `Display.scad` (parametric display bezel) and `Bezel.stl` (the printed bezel) |
+| `mechanical/` | `Panel.dxf` (panel artwork), `Display.scad` (parametric display bezel and standoff), `Bezel1.stl` to `Bezel3.stl` (versions of the bezel, for printing) and `Standoff.stl` (the standoff) |
 | `docs/reference/` | Index of third-party documents (the documents themselves are not committed) |
 
 `Display.scad` uses the OpenSCAD [threadlib](https://github.com/adrianschlatter/threadlib) library, which is not included. `Display.stl` is generated from it and is not committed.
